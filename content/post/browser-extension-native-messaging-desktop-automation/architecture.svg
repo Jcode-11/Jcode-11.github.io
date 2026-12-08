@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="690" viewBox="0 0 1100 690" role="img" aria-labelledby="title desc">
+  <title id="title">从网页任务到 Windows 控件的执行路径</title>
+  <desc id="desc">网页内容脚本通过扩展后台，经 Native Messaging 调用本机辅助程序，再由 UI Automation 与桌面控件交互。</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#267e73"/></marker></defs>
+  <style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#163047}.title{font-size:29px;font-weight:700}.label{font-size:24px;font-weight:700}.note{font-size:20px;fill:#526778}.arrow{stroke:#267e73;stroke-width:3;fill:none;marker-end:url(#arrow)}</style>
+  <rect width="1100" height="690" rx="20" fill="#f8f6ef"/>
+  <text x="50" y="58" class="title">网页和桌面各用自己的操作接口，中间传递任务与结果</text>
+  <rect x="35" y="90" width="1030" height="210" rx="16" fill="#e9f2ec"/>
+  <text x="60" y="126" class="note">浏览器范围</text>
+  <rect x="60" y="150" width="280" height="112" rx="12" fill="#fff" stroke="#b8cfc3"/>
+  <text x="200" y="195" text-anchor="middle" class="label">网页 / 内容脚本</text>
+  <text x="200" y="231" text-anchor="middle" class="note">查找 DOM、填写表单</text>
+  <rect x="430" y="150" width="300" height="112" rx="12" fill="#fff" stroke="#b8cfc3"/>
+  <text x="580" y="195" text-anchor="middle" class="label">扩展后台</text>
+  <text x="580" y="231" text-anchor="middle" class="note">校验请求、分派本机任务</text>
+  <path d="M348 205h68" class="arrow"/>
+  <text x="886" y="184" text-anchor="middle" class="note">用户选择接口</text>
+  <text x="886" y="223" text-anchor="middle" class="note">JSON 提供文档路径</text>
+  <path d="M580 275v94" class="arrow"/>
+  <text x="606" y="332" class="note">Native Messaging：JSON + stdin / stdout</text>
+  <rect x="35" y="390" width="1030" height="235" rx="16" fill="#e9edf5"/>
+  <text x="60" y="426" class="note">本机进程范围</text>
+  <rect x="60" y="454" width="280" height="112" rx="12" fill="#fff" stroke="#bac8dd"/>
+  <text x="200" y="499" text-anchor="middle" class="label">文件窗口 / 桌面控件</text>
+  <text x="200" y="535" text-anchor="middle" class="note">文件名输入框、打开按钮</text>
+  <rect x="430" y="454" width="300" height="112" rx="12" fill="#fff" stroke="#bac8dd"/>
+  <text x="580" y="499" text-anchor="middle" class="label">本机辅助程序</text>
+  <text x="580" y="535" text-anchor="middle" class="note">脚本或 EXE，按任务执行</text>
+  <path d="M418 510h-68" class="arrow"/>
+  <text x="887" y="491" text-anchor="middle" class="note">UI Automation</text>
+  <text x="887" y="529" text-anchor="middle" class="note">读取属性、调用 Pattern</text>
+  <text x="550" y="662" text-anchor="middle" class="note">执行结果沿消息通道返回；点击打开、上传成功、保存成功需要分别确认。</text>
+</svg>
